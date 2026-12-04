@@ -24,7 +24,7 @@ data:extend({
     {
         type = "recipe",
         name = "oil-burner-crude",
-        category = "oil-burner-recipe",
+        categories = {"oil-burner-recipe"},
         enabled = true,
         hide_from_player_crafting = true,
         energy_required = 30,
@@ -42,7 +42,7 @@ data:extend({
     {
         type = "recipe",
         name = "oil-burner-light",
-        category = "oil-burner-recipe",
+        categories = {"oil-burner-recipe"},
         enabled = true,
         hide_from_player_crafting = true,
         energy_required = 30,
@@ -60,7 +60,7 @@ data:extend({
     {
         type = "recipe",
         name = "oil-burner-heavy",
-        category = "oil-burner-recipe",
+        categories = {"oil-burner-recipe"},
         enabled = true,
         hide_from_player_crafting = true,
         energy_required = 30,
@@ -78,7 +78,7 @@ data:extend({
     {
         type = "recipe",
         name = "oil-burner-petroleum",
-        category = "oil-burner-recipe",
+        categories = {"oil-burner-recipe"},
         enabled = true,
         hide_from_player_crafting = true,
         energy_required = 30,
@@ -96,7 +96,7 @@ data:extend({
     {
         type = "recipe",
         name = "oil-burner-lubricant",
-        category = "oil-burner-recipe",
+        categories = {"oil-burner-recipe"},
         enabled = true,
         hide_from_player_crafting = true,
         energy_required = 30,
